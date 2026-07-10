@@ -1,0 +1,311 @@
+/* ==========================
+   About Card
+========================== */
+
+.about-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,.08);
+    position: relative;
+}
+
+/* .top-border{
+    width:100%;
+    height:5px;
+    background:#5f49f6;
+    border-radius:12px 12px 0 0;
+    position:absolute;
+    left:0;
+    top:0;
+} */
+
+.about-card h2{
+    margin-top:10px;
+    font-size:28px;
+    color:#222;
+}
+
+.subtitle{
+    color:#777;
+    margin-bottom:25px;
+}
+
+/* ==========================
+   Form
+========================== */
+
+.form-group{
+    margin-bottom:25px;
+}
+
+.form-group label{
+    display:block;
+    font-weight:600;
+    margin-bottom:8px;
+    color:#333;
+}
+
+textarea{
+    width:100%;
+    min-height:130px;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    resize:none;
+    font-size:15px;
+    outline:none;
+}
+
+textarea:focus{
+    border-color:#5f49f6;
+}
+
+/* ==========================
+   Upload Box
+========================== */
+
+.upload-box{
+    display:block;
+    border:2px dashed #d6d3ff;
+    border-radius:12px;
+    padding:25px;
+    background:#fafaff;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.upload-box:hover{
+    border-color:#5f49f6;
+    background:#f5f4ff;
+}
+
+.upload-content{
+    text-align:center;
+}
+
+.upload-icon{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.upload-content p{
+    font-weight:600;
+    margin:8px 0;
+}
+
+.upload-content small{
+    color:#777;
+}
+
+.file-name{
+    margin-top:10px;
+    color:#5f49f6;
+    font-size:14px;
+    font-weight:600;
+}
+
+/* ==========================
+   Documents
+========================== */
+
+.upload-subtitle{
+    color:#777;
+    margin-bottom:15px;
+    font-size:14px;
+}
+
+.document-row{
+    display:grid;
+    grid-template-columns:2fr 2fr 60px;
+    gap:15px;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.document-name{
+    width:100%;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    outline:none;
+}
+
+.document-name:focus{
+    border-color:#5f49f6;
+}
+
+.document-file{
+    width:100%;
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    background:#fff;
+}
+
+.delete-btn{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:8px;
+    background:#f5f5f5;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+.delete-btn:hover{
+    background:#ffe8e8;
+    color:red;
+}
+
+.add-document{
+    width:100%;
+    margin-top:10px;
+    padding:14px;
+    border:2px dashed #d8d3ff;
+    border-radius:10px;
+    background:#fafaff;
+    color:#5f49f6;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.add-document:hover{
+    background:#f1efff;
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.btns{
+    display:flex;
+    justify-content:space-between;
+    margin-top:30px;
+}
+
+.back-btn{
+    background:#fff;
+    border:1px solid #ddd;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.back-btn:hover{
+    background:#f5f5f5;
+}
+
+.next-btn{
+    background:#5f49f6;
+    color:#fff;
+    border:none;
+    padding:12px 30px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.next-btn:hover{
+    background:#4b38d4;
+}
+
+/* ==========================
+   Error
+========================== */
+
+.error{
+    display:block;
+    color:red;
+    font-size:13px;
+    margin-top:5px;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:768px){
+
+.document-row{
+    grid-template-columns:1fr;
+}
+
+.delete-btn{
+    width:100%;
+}
+
+.btns{
+    flex-direction:column;
+    gap:15px;
+}
+
+.back-btn,
+.next-btn{
+    width:100%;
+}
+.brand-header{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.brand-logo{
+    width:24px;
+    height:24px;
+    background:#5B3DF5;
+    border-radius:6px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.brand-name{
+    font-size:18px;
+    font-weight:600;
+    color:#222;
+}
+.upload-box{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border:2px dashed #d7d2ff;
+    border-radius:12px;
+    padding:30px;
+    cursor:pointer;
+    background:#fcfbff;
+}
+
+.upload-content{
+    flex:1;
+    text-align:center;
+}
+
+.upload-icon{
+    font-size:52px;
+    color:#5B3DF5;
+    margin-bottom:12px;
+}
+
+.upload-content p{
+    margin:0;
+    font-size:22px;
+    font-weight:600;
+    color:#222;
+}
+
+.upload-content small{
+    display:block;
+    margin-top:8px;
+    color:#666;
+    font-size:16px;
+}
+
+
+
+}

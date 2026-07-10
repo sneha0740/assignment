@@ -1,0 +1,132 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+/* body{
+
+background:#f5f5f5;
+
+display:flex;
+
+justify-content:center;
+
+padding:40px;
+} */
+
+/* body{
+    margin:0;
+    padding:30px;
+    background:#f5f5f5;
+} */
+
+body{
+    background:#f5f7fb;
+    font-family:'Segoe UI',sans-serif;
+}
+
+
+
+/* .container{
+    width:min(95vw, 1400px);
+    margin:30px auto;
+    padding:35px;
+    background:#fff;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    box-sizing:border-box;
+} */
+ .container{
+    width:92%;
+    max-width:1200px;
+    margin:35px auto;
+}
+.logo{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+margin-bottom:25px;
+
+}
+
+.stepper{
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+margin-bottom:35px;
+
+}
+
+.step{
+
+text-align:center;
+
+}
+
+.step span{
+
+width:35px;
+
+height:35px;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:#ddd;
+
+margin:auto;
+
+}
+
+.step.active span{
+
+background:#5b3df5;
+
+color:white;
+
+}
+
+.line{
+
+height:2px;
+
+background:#ddd;
+
+flex:1;
+
+margin:0 10px;
+
+}
+
+.card h2{
+
+text-align:center;
+
+margin-bottom:10px;
+
+}
+
+.subtitle{
+
+text-align:center;
+
+margin-bottom:30px;
+
+color:#777;
+
+}
