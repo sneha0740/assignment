@@ -155,11 +155,6 @@ Additional Features:
 \- File Validation
 
 
-
-\---
-
-
-
 \## User Experience
 
 
@@ -176,10 +171,6 @@ Additional Features:
 
 
 
-\---
-
-
-
 \## Project Structure
 
 
@@ -190,11 +181,13 @@ project/
 
 │
 
-├── index.html
-
-├── style.css
-
-├── main.js
+│── README.md
+│── index.html
+│── style.css
+│── main.js
+│── step1.js
+│── step2.js
+│── step3.js
 
 │
 
@@ -207,12 +200,6 @@ project/
 │
 
 └── assets/
-
-
-
-
-
-\---
 
 
 
@@ -237,11 +224,6 @@ project/
 | Passport Photo | Allowed: PNG, JPG, JPEG |
 
 
-
-\---
-
-
-
 \## Key Highlights
 
 
@@ -257,13 +239,6 @@ project/
 \- Clean Code Architecture
 
 \- Maintainable Project Structure
-
-
-
-\---
-
-
-
 
 
 \## How to Run
@@ -287,10 +262,6 @@ git clone <repository-url>
 
 
 3\. Run using Live Server .
-
-
-
-\---
 
 
 
